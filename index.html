@@ -600,6 +600,15 @@ main{position:relative;z-index:10}
 .sv-fast ul{margin:0}
 .sv-fast>div{display:flex;flex-direction:column;gap:18px}
 @media(max-width:760px){.sv-fast{grid-template-columns:1fr}}
+.sv-buy{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.sv-btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;border:1px solid rgba(124,92,255,.55);
+  background:linear-gradient(135deg,rgba(124,92,255,.22),rgba(124,92,255,.06));color:var(--starlight);text-decoration:none;
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;transition:background .3s,border-color .3s,box-shadow .3s}
+.sv-btn:hover,.sv-btn:focus-visible{background:linear-gradient(135deg,rgba(124,92,255,.45),rgba(124,92,255,.15));border-color:rgba(160,135,255,.9);box-shadow:0 0 28px -8px rgba(124,92,255,.7)}
+.sv-btn:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.sv-alt{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mist);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.sv-alt:hover,.sv-alt:focus-visible{color:var(--starlight);border-color:var(--violet)}
+.sv-fast .sv-buy{margin-top:6px}
 .sv-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(14px,1.6vw,22px);margin-top:clamp(14px,1.6vw,22px)}
 .sv-how{margin:clamp(48px,8vh,90px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,28px);
   border-top:1px solid var(--line-soft);padding-top:clamp(28px,4vh,44px)}
@@ -944,6 +953,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
       <div class="sv-k">Website · 5 Days</div>
       <h3>Live in five days</h3>
       <div class="sv-p">$1,500</div>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/14A14ncFG9QH6SxdpS8EM0w" target="_blank" rel="noopener" aria-label="Website in 5 Days: Start · $750 deposit (secure checkout by Stripe, opens in a new tab)" data-hover>Start · $750 deposit <span aria-hidden="true">→</span></a></div>
     </div>
     <ul>
       <li>Up to 3 custom pages, designed from your free mockup</li>
@@ -966,6 +976,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
         <li>Connected to your Google Business Profile</li>
         <li>Live in about a week</li>
       </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/eVq5kDcFGgf5dgVadG8EM0c" target="_blank" rel="noopener" aria-label="Starter website: Start · $425 deposit (secure checkout by Stripe, opens in a new tab)" data-hover>Start · $425 deposit <span aria-hidden="true">→</span></a></div>
     </article>
     <article class="sv-card feat rv rv-d1">
       <span class="sv-tag">Most popular</span>
@@ -978,6 +989,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
         <li>Local SEO setup, so you show up when people nearby search</li>
         <li>Live in 1–2 weeks</li>
       </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/7sY7sLdJK0g75OtclO8EM0d" target="_blank" rel="noopener" aria-label="Standard website: Start · $950 deposit (secure checkout by Stripe, opens in a new tab)" data-hover>Start · $950 deposit <span aria-hidden="true">→</span></a></div>
     </article>
     <article class="sv-card rv rv-d2">
       <div class="sv-k">Website · Premium</div>
@@ -990,6 +1002,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
         <li>Full local SEO across Google, Apple Maps and Bing</li>
         <li>Live in 2–3 weeks</li>
       </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/9B6cN53560g72ChdpS8EM0e" target="_blank" rel="noopener" aria-label="Premium website: Start · $1,700 deposit (secure checkout by Stripe, opens in a new tab)" data-hover>Start · $1,700 deposit <span aria-hidden="true">→</span></a></div>
     </article>
   </div>
 
@@ -1003,6 +1016,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
         <li>Up to 30 minutes of edits every month: prices, hours, photos, specials</li>
         <li>Or $590 a year, which is two months free. Cancel any time.</li>
       </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/eVq14n6hi9QHekZ4Tm8EM0i" target="_blank" rel="noopener" aria-label="Website care plan: Subscribe · $59/mo (secure checkout by Stripe, opens in a new tab)" data-hover>Subscribe · $59/mo <span aria-hidden="true">→</span></a><a class="sv-alt" href="https://buy.stripe.com/3cI9ATbBC7Iz6SxadG8EM0j" target="_blank" rel="noopener" aria-label="Website care plan: pay yearly, $590 (opens in a new tab)">Or pay yearly · $590</a></div>
     </article>
     <article class="sv-card rv rv-d1">
       <div class="sv-k">Ongoing · Growth</div>
@@ -1013,6 +1027,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
         <li>2 Google Business Profile posts and a reply to every new review</li>
         <li>A short monthly report. Cancel any time.</li>
       </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/fZu6oH5de1kba4J99C8EM0x" target="_blank" rel="noopener" aria-label="Growth care plan: Subscribe · $249/mo (secure checkout by Stripe, opens in a new tab)" data-hover>Subscribe · $249/mo <span aria-hidden="true">→</span></a></div>
     </article>
     <article class="sv-card rv rv-d2">
       <div class="sv-k">Ongoing · Advertising</div>
@@ -1023,6 +1038,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
         <li>Plus one 15-second motion ad each month</li>
         <li>Planned around your specials and events. Cancel any time.</li>
       </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/5kQ28r9tugf55OtbhK8EM0b" target="_blank" rel="noopener" aria-label="Social and Ads Plan: Subscribe · $450/mo (secure checkout by Stripe, opens in a new tab)" data-hover>Subscribe · $450/mo <span aria-hidden="true">→</span></a></div>
     </article>
   </div>
 
@@ -1038,6 +1054,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
           <li>Sized for feed and story, print-ready if needed</li>
           <li>2 rounds of revisions, in about 3 business days</li>
         </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/fZu4gzbBC6Eva4J5Xq8EM08" target="_blank" rel="noopener" aria-label="Single ad: Buy now · $195 (secure checkout by Stripe, opens in a new tab)" data-hover>Buy now · $195 <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="sv-card feat rv rv-d1">
         <span class="sv-tag">Best value</span>
@@ -1050,6 +1067,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
           <li>Plus a print-ready flyer or poster</li>
           <li>2 rounds of revisions, in about 1 week</li>
         </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/8x29AT9tugf5ekZ3Pi8EM09" target="_blank" rel="noopener" aria-label="Ad kit: Buy now · $495 (secure checkout by Stripe, opens in a new tab)" data-hover>Buy now · $495 <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="sv-card rv rv-d2">
         <div class="sv-k">Ad · Motion</div>
@@ -1061,6 +1079,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
           <li>Plus 2 matching still ads</li>
           <li>2 rounds of revisions, in about 1 week</li>
         </ul>
+      <div class="sv-buy"><a class="sv-btn" href="https://buy.stripe.com/bJe14n6hi6Ev90F99C8EM0a" target="_blank" rel="noopener" aria-label="Motion ad: Buy now · $650 (secure checkout by Stripe, opens in a new tab)" data-hover>Buy now · $650 <span aria-hidden="true">→</span></a></div>
       </article>
     </div>
     <p class="sv-intro rv" style="margin:22px 0 0">Menus, menu boards, signage, banners, vehicle graphics and bigger campaigns are quoted per project. You get a written quote before any work starts.</p>
@@ -1068,8 +1087,8 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
 
   <div class="sv-how">
     <div class="rv"><b>01 · Free mockup</b>We design a free homepage mockup for your business. There's no cost and no obligation.</div>
-    <div class="rv rv-d1"><b>02 · Agreement</b>A one-page written agreement covers the scope, the price and the timeline before anything is paid.</div>
-    <div class="rv rv-d2"><b>03 · 50% to start</b>A 50% deposit by card starts the build. Payments are processed securely by Stripe.</div>
+    <div class="rv rv-d1"><b>02 · Agreement</b>A one-page written agreement covers the scope, the price and the timeline before any work starts.</div>
+    <div class="rv rv-d2"><b>03 · 50% to start</b>A 50% deposit by card starts the build. Pay it with the button on any package. Payments are processed securely by Stripe.</div>
     <div class="rv rv-d3"><b>04 · 50% at launch</b>You review the site and get two rounds of revisions. The remaining 50% is due when you approve it, before it goes live.</div>
   </div>
 
