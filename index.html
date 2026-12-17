@@ -839,7 +839,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
   <div class="con-head">
     <div class="eyebrow rv">03 — Constellation of Work</div>
     <h2 class="h-display h-xl wr" style="max-width:14ch">Worlds already <span class="it">built.</span></h2>
-    <p class="hero-sub rv" style="margin-top:22px">Seventeen brand worlds on one turning body. Drag it, or let the descent turn it for you.</p>
+    <p class="hero-sub rv" style="margin-top:22px">Eleven brand worlds on one turning body. Drag it, or let the descent turn it for you.</p>
   </div>
 
   <div class="con-track-wrap" id="conWrap">
@@ -867,7 +867,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
             <line class="orr-rose-n" x1="0" y1="0" x2="0" y2="-80"></line>
           </svg>
           <ol></ol>
-          <p class="orr-count"><b>01</b><i>/18</i></p>
+          <p class="orr-count"><b>01</b><i>/12</i></p>
         </nav>
       </div>
     </div>
@@ -884,10 +884,6 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
     <li data-slug="museo" data-world="w-museo" data-tag="Nocturnal museum · candlelight &amp; grain" data-pal="#241708,#e3b95e,#120b04">
       <a href="https://museo-della-notte.vercel.app/museo.html" target="_blank" rel="noopener">Museo della Notte</a>
       <p>A museum that only opens after dark. Gold leaf on ink, entered through a curtain that lifts as you arrive.</p>
-    </li>
-    <li data-slug="hymn" data-world="w-hymn" data-tag="Gothic fashion · ritual lookbook" data-pal="#1c0507,#a41e26,#d8d3d6">
-      <a href="https://obsidian-hymn.vercel.app" target="_blank" rel="noopener">Obsidian Hymn</a>
-      <p>Liturgical apparel sold from a reliquary. Sigils drawn as line art, and a lookbook that reads like a hymnal.</p>
     </li>
     <li data-slug="aether" data-world="w-aether" data-tag="Luxury car rental · pearl &amp; coral" data-pal="#efe9df,#d26a55,#cfc3b1">
       <a href="https://aether-rentals.vercel.app/" target="_blank" rel="noopener">Aether Rentals</a>
@@ -921,29 +917,9 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
       <a href="#constellation">HOLT</a>
       <p>A solitary estate at 64°N. The hero is a scroll-scrubbed film of the Icelandic highlands, decoded frame by frame.</p>
     </li>
-    <li data-slug="colorstorm" data-world="w-colorstorm" data-live="0" data-tag="Streetwear · drawn by a nine-year-old" data-pal="#0e0e10,#e83e8c,#f5c518">
-      <a href="#constellation">Colorstorm</a>
-      <p>Streetwear drawn by a nine-year-old, treated with exactly the seriousness it deserves. Wear the storm.</p>
-    </li>
     <li data-slug="fade" data-world="w-fade" data-tag="Barbershop · booking &amp; product shelf" data-pal="#0b0b0c,#b9975b,#2a2622">
       <a href="https://fade-avenue.vercel.app" target="_blank" rel="noopener">Fade Avenue</a>
       <p>A Hattiesburg barbershop with online booking, a product shelf, and a cart that actually behaves.</p>
-    </li>
-    <li data-slug="equinox" data-world="w-equinox" data-tag="Local roastery · coffee, pops &amp; bubble tea" data-pal="#0c1220,#e0a85c,#1f3a5f">
-      <a href="https://equinox-coffee.vercel.app" target="_blank" rel="noopener">Equinox Coffee</a>
-      <p>Locally roasted coffee, house-made ice pops and bubble tea, in a site as warm as the room it's named after.</p>
-    </li>
-    <li data-slug="oec" data-world="w-oec" data-tag="Hibachi &amp; sushi · online ordering" data-pal="#f2efe8,#d9645c,#1fb6b6">
-      <a href="https://oec-japanese-express.vercel.app" target="_blank" rel="noopener">OEC Japanese Express</a>
-      <p>Hibachi and sushi with online ordering. Ingredients laid out like a specimen chart.</p>
-    </li>
-    <li data-slug="crab" data-world="w-crab" data-tag="Cajun seafood · pickup ordering" data-pal="#0e0e10,#e85d2f,#8c1d13">
-      <a href="https://the-crab-house.vercel.app" target="_blank" rel="noopener">The Crab House</a>
-      <p>Cajun seafood and hot wings, ordered for pickup without a single dead end in the flow.</p>
-    </li>
-    <li data-slug="jerrys" data-world="w-jerrys" data-tag="Repair shop · rebuilt from an ageing PHP site" data-pal="#0e0e10,#c1121f,#1a1a1c">
-      <a href="https://jerrys-automotive.vercel.app" target="_blank" rel="noopener">Jerry's Automotive</a>
-      <p>A long-standing repair shop rebuilt from an ageing PHP site, with the focus moved back onto the work.</p>
     </li>
     <li data-slug="kaylee" data-world="w-kaylee" data-live="0" data-tag="Designer's portfolio · stark black &amp; white" data-pal="#ededed,#d91e18,#000000">
       <a href="#constellation">Kaylee Design Studio</a>
@@ -1971,7 +1947,7 @@ var WORLDS = orrOn ? Array.prototype.map.call(orrIndex.children, function(li, i,
   var last = (i === all.length - 1);
   return { i:i, slug:li.dataset.slug, world:li.dataset.world,
            /* numbered from the list, so adding a project never means
-              renumbering seventeen data attributes by hand */
+              renumbering data attributes by hand */
            no: last ? "SIG-∞" : "SIG-" + (i + 1 < 10 ? "0" : "") + (i + 1),
            live: li.dataset.live !== "0",
            tag:li.dataset.tag, pal:li.dataset.pal.split(","),
