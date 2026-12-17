@@ -580,6 +580,49 @@ main{position:relative;z-index:10}
   background:var(--violet)}
 
 /* ---------- signal ---------- */
+/* ---------- services, pricing & policies ---------- */
+#services .sv-intro{max-width:640px;color:var(--mist);font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.7;margin:0 0 clamp(36px,6vh,64px)}
+.sv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:clamp(14px,1.6vw,22px)}
+.sv-card{position:relative;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,2.4vw,32px);
+  background:linear-gradient(160deg,rgba(36,22,83,.28),rgba(5,6,12,.55));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  display:flex;flex-direction:column;gap:14px}
+.sv-card.feat{border-color:rgba(124,92,255,.5);box-shadow:0 0 40px -12px rgba(124,92,255,.45)}
+.sv-k{font-family:var(--mono);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--mist)}
+.sv-card h3{font-family:var(--display);font-weight:300;font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1.1;margin:0;color:var(--starlight)}
+.sv-p{font-family:var(--display);font-weight:250;font-size:clamp(2rem,3.4vw,2.8rem);line-height:1;color:var(--starlight)}
+.sv-p small{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--dim);margin-left:8px;text-transform:uppercase}
+.sv-card ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;color:var(--ice);font-size:.95rem;line-height:1.5}
+.sv-card li{padding-left:18px;position:relative}
+.sv-card li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:1px;background:var(--violet)}
+.sv-tag{position:absolute;top:18px;right:18px;font-family:var(--mono);font-size:9px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--starlight);background:rgba(124,92,255,.35);border:1px solid rgba(124,92,255,.6);border-radius:999px;padding:5px 10px}
+.sv-fast{margin:0 0 clamp(14px,1.6vw,22px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(18px,3vw,48px);align-items:center}
+.sv-fast ul{margin:0}
+.sv-fast>div{display:flex;flex-direction:column;gap:18px}
+@media(max-width:760px){.sv-fast{grid-template-columns:1fr}}
+.sv-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(14px,1.6vw,22px);margin-top:clamp(14px,1.6vw,22px)}
+.sv-how{margin:clamp(48px,8vh,90px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,28px);
+  border-top:1px solid var(--line-soft);padding-top:clamp(28px,4vh,44px)}
+.sv-how div{color:var(--ice);font-size:.95rem;line-height:1.6}
+@media(max-width:900px){.sv-how{grid-template-columns:1fr 1fr}}@media(max-width:520px){.sv-how{grid-template-columns:1fr}}
+#services .h-display{margin-bottom:clamp(20px,3vh,32px)}
+.pol details p,.sv-intro,.sv-how div{text-shadow:0 0 12px rgba(3,4,9,.95),0 0 26px rgba(3,4,9,.8)}
+.sv-how b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--mist);font-weight:400;margin-bottom:8px}
+.pol{margin-top:clamp(48px,8vh,90px);max-width:880px}
+.pol h3{font-family:var(--display);font-weight:300;font-size:clamp(1.5rem,2.4vw,2rem);margin:0 0 18px;color:var(--starlight)}
+.pol details{border-top:1px solid var(--line-soft)}
+.pol details:last-of-type{border-bottom:1px solid var(--line-soft)}
+.pol summary{cursor:pointer;list-style:none;padding:18px 0;font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ice);
+  display:flex;justify-content:space-between;gap:16px}
+.pol summary::-webkit-details-marker{display:none}
+.pol summary::after{content:"+";color:var(--violet);font-size:14px;letter-spacing:0}
+.pol details[open] summary::after{content:"−"}
+.pol details p{margin:0 0 18px;color:var(--mist);line-height:1.7;font-size:.95rem;max-width:760px}
+.contact-lines{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:28px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mist)}
+.contact-lines a{color:var(--ice);text-decoration:none}
+.f-legal{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.f-legal a{color:var(--mist);text-decoration:none}
 #signal{min-height:100svh;display:flex;flex-direction:column;justify-content:center;text-align:center}
 .sig-orbit{position:absolute;left:50%;top:50%;width:min(110vmin,980px);height:min(110vmin,980px);
   transform:translate(-50%,-50%);pointer-events:none;opacity:.4}
@@ -705,7 +748,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
   <a href="#drift" data-hover><span>Drift</span></a>
   <a href="#nebula" data-hover><span>Nebula</span></a>
   <a href="#constellation" data-hover><span>Worlds</span></a>
-  <a href="#voices" data-hover><span>Voices</span></a>
+  <a href="#services" data-hover><span>Pricing</span></a>
   <a href="#signal" data-hover><span>Signal</span></a>
 </nav>
 
@@ -912,45 +955,173 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
     </li>
   </ol>
 </section>
-<!-- ================= VOICES ================= -->
-<section class="sec" id="voices">
-  <div class="eyebrow rv" style="justify-content:center">04 — Voices from the Void</div>
-  <h2 class="h-display h-lg wr" style="text-align:center;margin-bottom:clamp(40px,8vh,80px)">Transmissions from those who <span class="it-teal">shipped.</span></h2>
-  <div class="voice-stage" id="voiceStage">
-    <div class="voice on">
-      <blockquote>Astroh Atelier doesn't just build websites — they build atmospheres. Ours is now truly unforgettable.</blockquote>
-      <cite><b>Élise Fontaine</b> — Brand Director, Studio Nocturne</cite>
+<!-- ================= SIGNAL ================= -->
+<!-- ================= SERVICES, PRICING & POLICIES ================= -->
+<section class="sec" id="services">
+  <div class="eyebrow rv">04 — Services &amp; Pricing</div>
+  <h2 class="h-display h-lg wr">Clear prices. <span class="it">No surprises.</span></h2>
+  <p class="sv-intro rv rv-d1">Astroh Atelier is a design studio in Braselton, Georgia. We design custom websites and visual advertising for local businesses, including restaurants, salons, tattoo studios, trades and shops. Every website is a fixed price, and you own everything we make for you.</p>
+
+  <article class="sv-card feat sv-fast rv">
+    <span class="sv-tag">Fastest launch</span>
+    <div>
+      <div class="sv-k">Website · 5 Days</div>
+      <h3>Live in five days</h3>
+      <div class="sv-p">$1,500</div>
     </div>
-    <div class="voice">
-      <blockquote>The cinematic attention to detail is unparalleled. Cole brought a level of craft we didn't think was achievable.</blockquote>
-      <cite><b>James Whitmore</b> — Creative Director, Arcturus Studio</cite>
-    </div>
-    <div class="voice">
-      <blockquote>Every scroll and hover feels intentional. Our bounce rate dropped 40% after the redesign — remarkable.</blockquote>
-      <cite><b>Priya Nair</b> — CEO, Velour Collective</cite>
-    </div>
-    <div class="voice">
-      <blockquote>The site now feels like a world, not just a page.</blockquote>
-      <cite><b>Callum Reid</b> — Creative Principal, Helix Creative</cite>
-    </div>
-    <div class="voice">
-      <blockquote>Transformative work. Our site became something we're genuinely proud to share with every new client.</blockquote>
-      <cite><b>Sofia Hernandez</b> — Founder, Maison Lumière</cite>
-    </div>
-    <div class="voice">
-      <blockquote>I came in wanting a simple site. I left with a luxury experience that closes deals. Worth every penny.</blockquote>
-      <cite><b>Marcus Bell</b> — Founder, Bell &amp; Co Advisory</cite>
-    </div>
+    <ul>
+      <li>Up to 3 custom pages, designed from your free mockup</li>
+      <li>We write all the copy for you</li>
+      <li>Booking, order or quote-request form</li>
+      <li>Google Business Profile tune-up included</li>
+      <li>Live 5 business days after you approve your mockup</li>
+    </ul>
+  </article>
+
+  <div class="sv-grid">
+    <article class="sv-card rv">
+      <div class="sv-k">Website · Starter</div>
+      <h3>One page, done right</h3>
+      <div class="sv-p">$850</div>
+      <ul>
+        <li>Custom one-page site, mobile-first</li>
+        <li>Services or menu, hours, map and your Google rating</li>
+        <li>One-tap call or book button</li>
+        <li>Connected to your Google Business Profile</li>
+        <li>Live in about a week</li>
+      </ul>
+    </article>
+    <article class="sv-card feat rv rv-d1">
+      <span class="sv-tag">Most popular</span>
+      <div class="sv-k">Website · Standard</div>
+      <h3>The full presence</h3>
+      <div class="sv-p">$1,900</div>
+      <ul>
+        <li>Up to 5 custom pages: home, services, gallery, about and contact</li>
+        <li>Booking, order or quote-request form</li>
+        <li>Local SEO setup, so you show up when people nearby search</li>
+        <li>Live in 1–2 weeks</li>
+      </ul>
+    </article>
+    <article class="sv-card rv rv-d2">
+      <div class="sv-k">Website · Premium</div>
+      <h3>Built to grow</h3>
+      <div class="sv-p">$3,400</div>
+      <ul>
+        <li>Up to 10 pages</li>
+        <li>Online booking or ordering connected to the system you already use</li>
+        <li>Copywriting help and an updatable gallery</li>
+        <li>Full local SEO across Google, Apple Maps and Bing</li>
+        <li>Live in 2–3 weeks</li>
+      </ul>
+    </article>
   </div>
-  <div class="voice-hud rv">
-    <button class="vbtn" id="vPrev" data-hover aria-label="Previous voice">←</button>
-    <div class="vidx">VOICE <b id="vNow">01</b> / 06</div>
-    <div class="vprog"><i id="vProg"></i></div>
-    <button class="vbtn" id="vNext" data-hover aria-label="Next voice">→</button>
+
+  <div class="sv-row">
+    <article class="sv-card rv">
+      <div class="sv-k">Ongoing · Optional</div>
+      <h3>Website care plan</h3>
+      <div class="sv-p">$59<small>/ month</small></div>
+      <ul>
+        <li>Hosting, security, backups and uptime monitoring</li>
+        <li>Up to 30 minutes of edits every month: prices, hours, photos, specials</li>
+        <li>Or $590 a year, which is two months free. Cancel any time.</li>
+      </ul>
+    </article>
+    <article class="sv-card rv rv-d1">
+      <div class="sv-k">Ongoing · Growth</div>
+      <h3>Growth care plan</h3>
+      <div class="sv-p">$249<small>/ month</small></div>
+      <ul>
+        <li>Everything in the care plan, with up to 1 hour of edits a month</li>
+        <li>2 Google Business Profile posts and a reply to every new review</li>
+        <li>A short monthly report. Cancel any time.</li>
+      </ul>
+    </article>
+    <article class="sv-card rv rv-d2">
+      <div class="sv-k">Ongoing · Advertising</div>
+      <h3>Social &amp; Ads Plan</h3>
+      <div class="sv-p">$450<small>/ month</small></div>
+      <ul>
+        <li>8 custom social posts or ads every month</li>
+        <li>Plus one 15-second motion ad each month</li>
+        <li>Planned around your specials and events. Cancel any time.</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="sv-ads">
+    <div class="sv-k rv" style="margin:clamp(40px,7vh,72px) 0 18px">Advertising &amp; visuals · paid in full, delivered digitally</div>
+    <div class="sv-grid">
+      <article class="sv-card rv">
+        <div class="sv-k">Ad · Single</div>
+        <h3>One ad, done right</h3>
+        <div class="sv-p">$195</div>
+        <ul>
+          <li>One custom ad or social post</li>
+          <li>Sized for feed and story, print-ready if needed</li>
+          <li>2 rounds of revisions, in about 3 business days</li>
+        </ul>
+      </article>
+      <article class="sv-card feat rv rv-d1">
+        <span class="sv-tag">Best value</span>
+        <div class="sv-k">Ad · Kit</div>
+        <h3>A full promotion</h3>
+        <div class="sv-p">$495</div>
+        <ul>
+          <li>5 matching designs for one promotion, event or launch</li>
+          <li>Social ads and posts in feed and story sizes</li>
+          <li>Plus a print-ready flyer or poster</li>
+          <li>2 rounds of revisions, in about 1 week</li>
+        </ul>
+      </article>
+      <article class="sv-card rv rv-d2">
+        <div class="sv-k">Ad · Motion</div>
+        <h3>Video that stops the scroll</h3>
+        <div class="sv-p">$650</div>
+        <ul>
+          <li>A 15-second animated video ad with licensed music</li>
+          <li>Vertical and square, for Instagram, Facebook and TikTok</li>
+          <li>Plus 2 matching still ads</li>
+          <li>2 rounds of revisions, in about 1 week</li>
+        </ul>
+      </article>
+    </div>
+    <p class="sv-intro rv" style="margin:22px 0 0">Menus, menu boards, signage, banners, vehicle graphics and bigger campaigns are quoted per project. You get a written quote before any work starts.</p>
+  </div>
+
+  <div class="sv-how">
+    <div class="rv"><b>01 · Free mockup</b>We design a free homepage mockup for your business. There's no cost and no obligation.</div>
+    <div class="rv rv-d1"><b>02 · Agreement</b>A one-page written agreement covers the scope, the price and the timeline before anything is paid.</div>
+    <div class="rv rv-d2"><b>03 · 50% to start</b>A 50% deposit by card starts the build. Payments are processed securely by Stripe.</div>
+    <div class="rv rv-d3"><b>04 · 50% at launch</b>You review the site and get two rounds of revisions. The remaining 50% is due when you approve it, before it goes live.</div>
+  </div>
+
+  <div class="pol" id="policies">
+    <h3 class="rv">Policies</h3>
+    <details>
+      <summary>Refunds &amp; cancellation</summary>
+      <p>You can cancel a website project at any time before the first full version is delivered. In that case we refund your deposit, minus work already completed, up to 50% of the deposit. Once the first full version has been delivered, the deposit is non-refundable. The final 50% is only charged after you approve the finished site. Ad packages are paid in full up front. If you cancel before the first draft is delivered, we refund what you paid, minus work already done. After the first draft is delivered, the payment is non-refundable. Care plans and the Social &amp; Ads Plan can be cancelled any time. Cancel them yourself in the <a href="https://billing.stripe.com/p/login/cNi8wP7lm1kb2ChdpS8EM00">client billing portal</a>, where you can also update your card. Cancellation stops the next renewal, and past periods aren't refunded. To request a refund or cancellation, email colebowendesign@gmail.com or call 770-597-0061. Refunds go back to the original card within 5–10 business days.</p>
+    </details>
+    <details>
+      <summary>Payment terms</summary>
+      <p>All prices are in US dollars. Websites are billed 50% when the agreement is signed and 50% when you approve the finished site. Ad packages are paid in full when you order. Care plans and the Social &amp; Ads Plan are billed in advance (monthly, or yearly for the website care plan) and renew automatically until cancelled. Card payments are processed by Stripe, and we never see or store your card number. Sales tax is added where it applies. Extra pages or features beyond your package are quoted in writing before any work starts.</p>
+    </details>
+    <details>
+      <summary>Delivery, revisions &amp; ownership</summary>
+      <p>All work is delivered digitally: your website goes live on your own domain, and ad files are delivered for web and print. Each website includes two rounds of revisions after you see the first full version, and each ad package includes two rounds of revisions. When the work is paid in full, you own the finished website, its content and your domain outright. Photos, logos and text you provide stay yours. We may show finished work in our portfolio unless you ask us not to.</p>
+    </details>
+    <details>
+      <summary>Privacy</summary>
+      <p>When you contact us or become a client, we keep only the information needed to do your project and send you invoices and receipts: your name, business, email and phone. We never sell or share it, except with Stripe to process payments. This website does not use advertising trackers. To have your information deleted, email colebowendesign@gmail.com. Read the full <a href="legal.html#privacy" style="color:var(--ice)">privacy policy</a> and <a href="legal.html#terms" style="color:var(--ice)">terms of service</a>.</p>
+    </details>
+    <details>
+      <summary>Contact &amp; support</summary>
+      <p>Astroh Atelier · Cole Bowen<br>Braselton, Georgia, USA. We serve Braselton, Hoschton, Jefferson, Buford, Gainesville, Flowery Branch and the rest of North Georgia, and remote clients anywhere in the US.<br>Email: <a href="mailto:colebowendesign@gmail.com" style="color:var(--ice)">colebowendesign@gmail.com</a> · Phone and text: <a href="tel:+17705970061" style="color:var(--ice)">770-597-0061</a><br>We reply to messages within one business day.</p>
+    </details>
   </div>
 </section>
 
-<!-- ================= SIGNAL ================= -->
 <section class="sec" id="signal">
   <div class="sig-orbit" aria-hidden="true">
     <svg viewBox="0 0 100 100" fill="none">
@@ -968,6 +1139,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
     <a class="btn" href="mailto:colebowendesign@gmail.com?subject=Project%20Inquiry" data-hover>Start a transmission <span class="arr">→</span></a>
     <a class="link-line" href="https://www.instagram.com/astrohatelier" target="_blank" rel="noopener" data-hover>Instagram ↗</a>
   </div>
+  <div class="contact-lines rv rv-d2"><a href="mailto:colebowendesign@gmail.com" data-hover>colebowendesign@gmail.com</a><a href="tel:+17705970061" data-hover>770-597-0061</a><span>Braselton, GA</span></div>
   <div class="sig-coord rv rv-d3">RA 17h 22m &nbsp;·&nbsp; DEC +38° 47′ &nbsp;·&nbsp; Awaiting your signal</div>
 </section>
 </main>
@@ -978,6 +1150,7 @@ footer .f-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;
     Astroh Atelier
   </a>
   <a class="link-line" href="https://www.instagram.com/astrohatelier" target="_blank" rel="noopener" data-hover>Instagram ↗</a>
+  <div class="f-legal"><a href="#services" data-hover>Pricing</a> · <a href="#policies" data-hover>Refunds &amp; policies</a> · <a href="legal.html#terms" data-hover>Terms</a> · <a href="legal.html#privacy" data-hover>Privacy</a> · <a href="tel:+17705970061" data-hover>770-597-0061</a></div>
   <div class="f-note">© 2026 Astroh Atelier — All transmissions reserved</div>
 </footer>
 
@@ -2573,7 +2746,7 @@ function cacheRelicBounds(){
   conEndY   = r.top + window.scrollY + conWrap.offsetHeight - window.innerHeight*0.4;
   pageMax = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
   var top = function(id){ var e = document.getElementById(id); return e ? e.getBoundingClientRect().top + window.scrollY : 0; };
-  nebTop = top('nebula'); conTop = top('constellation'); voTop = top('voices'); siTop = top('signal');
+  nebTop = top('nebula'); conTop = top('constellation'); voTop = top('services'); siTop = top('signal');
 }
 cacheRelicBounds();
 window.addEventListener("resize", cacheRelicBounds);
@@ -2670,7 +2843,7 @@ if(reduced){
          The disk is left as a rim of light at the edge of frame. */
       nb = sm01((yNow - (nebTop - H*0.75))/(H*0.8)) * (1 - sm01((yNow - (conTop - H*0.95))/(H*0.7)));
       cx += (W*1.25 - cx)*nb;
-      /* Voices, then Signal: the camera falls toward the horizon. The shadow
+      /* Services, then Signal: the camera falls toward the horizon. The shadow
          rises from the bottom of the frame, the lensed arc a band of light
          along it, and the last words sit above that line. */
       var Rs = Math.min(W*0.46, H*0.38), Rv = Rs*0.62;
@@ -2777,31 +2950,6 @@ if(reduced){
     warpContent();                     /* and bend the page itself */
   };
 }
-
-/* ============ voices ============ */
-var voices = Array.prototype.slice.call(document.querySelectorAll(".voice"));
-var vNow = document.getElementById("vNow");
-var vProg = document.getElementById("vProg");
-var vi = 0, vTimer = null, VDUR = 7000;
-function showVoice(n){
-  vi = (n + voices.length) % voices.length;
-  voices.forEach(function(v,i){ v.classList.toggle("on", i===vi); });
-  vNow.textContent = pad2(vi+1);
-  if(!reduced){
-    vProg.style.transition = "none"; vProg.style.transform = "scaleX(0)";
-    void vProg.offsetWidth;
-    vProg.style.transition = "transform " + VDUR + "ms linear";
-    vProg.style.transform = "scaleX(1)";
-  }
-  restartVoiceTimer();
-}
-function restartVoiceTimer(){
-  if(vTimer) clearTimeout(vTimer);
-  if(!reduced) vTimer = setTimeout(function(){ showVoice(vi+1); }, VDUR);
-}
-document.getElementById("vNext").addEventListener("click", function(){ showVoice(vi+1); });
-document.getElementById("vPrev").addEventListener("click", function(){ showVoice(vi-1); });
-showVoice(0);
 
 /* ============ cursor ============ */
 if(finePointer && !reduced){
